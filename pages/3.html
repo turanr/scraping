@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог космических миссий и исследований космоса — SpaceBase.">
+  <title>SpaceBase — каталог космических миссий</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="../index.html"><span class="brand-mark">✦</span> SPACEBASE</a>
+  <nav><a href="../index.html">Миссии</a><a href="../about.html">О проекте</a><a href="../data/missions.json">JSON</a></nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <p class="eyebrow">OPEN SPACE DATABASE / 001—024</p>
+    <h1>Исследуй <em>космос.</em></h1>
+    <p class="hero-copy">Каталог реальных космических миссий: от первых полётов к Луне до исследования далёких миров.</p>
+    <div class="hero-stats"><div><strong>24</strong><span>миссии</span></div><div><strong>1959–2024</strong><span>годы запусков</span></div><div><strong>10+</strong><span>агентств и партнёров</span></div></div>
+  </section>
+  <section class="catalog">
+    <div class="section-heading"><div><p class="eyebrow">КАТАЛОГ / PAGE 3</p><h2>Космические миссии</h2></div><span class="result-count">8 записей на странице</span></div>
+    <div class="filters">
+      <label class="search-label">Поиск по названию<input id="search" type="search" placeholder="Например, Voyager..." autocomplete="off"></label>
+      <label>Агентство<select id="agency"><option value="">Все агентства</option><option>NASA</option><option>ESA</option><option>CNSA</option><option>JAXA</option></select></label>
+      <label>Статус<select id="status"><option value="">Любой статус</option><option>Активна</option><option>Завершена</option><option>В пути</option></select></label>
+    </div>
+    <div class="mission-grid" id="mission-list">
+      
+    <article class="mission-card" data-name="parker solar probe" data-agency="nasa" data-target="солнце" data-status="активна" data-year="2018">
+      <div class="card-top"><span class="mission-id">MISSION-017</span><span class="status">Активна</span></div>
+      <h2>Parker Solar Probe</h2>
+      <p class="description">Изучает солнечную корону и солнечный ветер, совершая близкие пролёты около Солнца.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>2018</dd></div>
+        <div><dt>Цель</dt><dd>Солнце</dd></div>
+        <div><dt>Тип</dt><dd>Солнечный зонд</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-017.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="bepicolombo" data-agency="esa / jaxa" data-target="меркурий" data-status="в пути" data-year="2018">
+      <div class="card-top"><span class="mission-id">MISSION-018</span><span class="status">В пути</span></div>
+      <h2>BepiColombo</h2>
+      <p class="description">Совместная европейско-японская миссия для исследования Меркурия.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>ESA / JAXA</dd></div>
+        <div><dt>Год запуска</dt><dd>2018</dd></div>
+        <div><dt>Цель</dt><dd>Меркурий</dd></div>
+        <div><dt>Тип</dt><dd>Орбитальные аппараты</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-018.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="chang'e 4" data-agency="cnsa" data-target="обратная сторона луны" data-status="активность посадочной миссии завершена" data-year="2018">
+      <div class="card-top"><span class="mission-id">MISSION-019</span><span class="status">Активность посадочной миссии завершена</span></div>
+      <h2>Chang'e 4</h2>
+      <p class="description">Первая успешная мягкая посадка на обратной стороне Луны.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>CNSA</dd></div>
+        <div><dt>Год запуска</dt><dd>2018</dd></div>
+        <div><dt>Цель</dt><dd>Обратная сторона Луны</dd></div>
+        <div><dt>Тип</dt><dd>Посадочный аппарат и луноход</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-019.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="mars 2020 / perseverance" data-agency="nasa" data-target="марс" data-status="активна" data-year="2020">
+      <div class="card-top"><span class="mission-id">MISSION-020</span><span class="status">Активна</span></div>
+      <h2>Mars 2020 / Perseverance</h2>
+      <p class="description">Ищет признаки древней микробной жизни и собирает образцы марсианского грунта.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>2020</dd></div>
+        <div><dt>Цель</dt><dd>Марс</dd></div>
+        <div><dt>Тип</dt><dd>Марсоход</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-020.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="james webb space telescope" data-agency="nasa / esa / csa" data-target="дальний космос" data-status="активна" data-year="2021">
+      <div class="card-top"><span class="mission-id">MISSION-021</span><span class="status">Активна</span></div>
+      <h2>James Webb Space Telescope</h2>
+      <p class="description">Инфракрасная обсерватория для изучения ранней Вселенной, звездообразования и атмосфер экзопланет.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA / ESA / CSA</dd></div>
+        <div><dt>Год запуска</dt><dd>2021</dd></div>
+        <div><dt>Цель</dt><dd>Дальний космос</dd></div>
+        <div><dt>Тип</dt><dd>Космический телескоп</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-021.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="dart" data-agency="nasa" data-target="двойной астероид дидим" data-status="завершена" data-year="2021">
+      <div class="card-top"><span class="mission-id">MISSION-022</span><span class="status">Завершена</span></div>
+      <h2>DART</h2>
+      <p class="description">Проверила возможность изменения орбиты небольшого небесного тела кинетическим ударом.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>2021</dd></div>
+        <div><dt>Цель</dt><dd>Двойной астероид Дидим</dd></div>
+        <div><dt>Тип</dt><dd>Технологическая демонстрация</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-022.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="juice" data-agency="esa" data-target="юпитер и ледяные спутники" data-status="в пути" data-year="2023">
+      <div class="card-top"><span class="mission-id">MISSION-023</span><span class="status">В пути</span></div>
+      <h2>JUICE</h2>
+      <p class="description">Направляется к Юпитеру для исследования Ганимеда, Европы и Каллисто.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>ESA</dd></div>
+        <div><dt>Год запуска</dt><dd>2023</dd></div>
+        <div><dt>Цель</dt><dd>Юпитер и ледяные спутники</dd></div>
+        <div><dt>Тип</dt><dd>Межпланетный зонд</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-023.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="europa clipper" data-agency="nasa" data-target="европа" data-status="в пути" data-year="2024">
+      <div class="card-top"><span class="mission-id">MISSION-024</span><span class="status">В пути</span></div>
+      <h2>Europa Clipper</h2>
+      <p class="description">Будет исследовать ледяную кору и океан под поверхностью спутника Юпитера Европы.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>2024</dd></div>
+        <div><dt>Цель</dt><dd>Европа</dd></div>
+        <div><dt>Тип</dt><dd>Межпланетный зонд</dd></div>
+      </dl>
+      <a class="detail-link" href="../mission-024.html">Карточка миссии <span>↗</span></a>
+    </article>
+    </div>
+    <p id="empty" class="empty" hidden>Ничего не найдено. Попробуй изменить фильтры.</p>
+    <nav class="pagination" aria-label="Страницы каталога"><a class="page-link " href="../index.html">1</a><a class="page-link " href="../pages/2.html">2</a><a class="page-link current" href="../pages/3.html">3</a></nav>
+  </section>
+  <section class="scraper-note"><span class="note-icon">⌘</span><div><strong>Для разработчиков</strong><p>Данные доступны в HTML и JSON. У каждой записи есть устойчивые CSS-классы и атрибуты data-* — удобно тренироваться с requests и BeautifulSoup.</p></div><a href="../data/missions.json">Открыть JSON →</a></section>
+</main>
+<footer><span>SPACEBASE © 2026</span><span>Учебный каталог · Данные для практики парсинга</span></footer>
+</body></html>

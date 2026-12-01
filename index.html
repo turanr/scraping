@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог космических миссий и исследований космоса — SpaceBase.">
+  <title>SpaceBase — каталог космических миссий</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">✦</span> SPACEBASE</a>
+  <nav><a href="index.html">Миссии</a><a href="about.html">О проекте</a><a href="data/missions.json">JSON</a></nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <p class="eyebrow">OPEN SPACE DATABASE / 001—024</p>
+    <h1>Исследуй <em>космос.</em></h1>
+    <p class="hero-copy">Каталог реальных космических миссий: от первых полётов к Луне до исследования далёких миров.</p>
+    <div class="hero-stats"><div><strong>24</strong><span>миссии</span></div><div><strong>1959–2024</strong><span>годы запусков</span></div><div><strong>10+</strong><span>агентств и партнёров</span></div></div>
+  </section>
+  <section class="catalog">
+    <div class="section-heading"><div><p class="eyebrow">КАТАЛОГ / PAGE 1</p><h2>Космические миссии</h2></div><span class="result-count">8 записей на странице</span></div>
+    <div class="filters">
+      <label class="search-label">Поиск по названию<input id="search" type="search" placeholder="Например, Voyager..." autocomplete="off"></label>
+      <label>Агентство<select id="agency"><option value="">Все агентства</option><option>NASA</option><option>ESA</option><option>CNSA</option><option>JAXA</option></select></label>
+      <label>Статус<select id="status"><option value="">Любой статус</option><option>Активна</option><option>Завершена</option><option>В пути</option></select></label>
+    </div>
+    <div class="mission-grid" id="mission-list">
+      
+    <article class="mission-card" data-name="apollo 11" data-agency="nasa" data-target="луна" data-status="завершена" data-year="1969">
+      <div class="card-top"><span class="mission-id">MISSION-001</span><span class="status">Завершена</span></div>
+      <h2>Apollo 11</h2>
+      <p class="description">Первая высадка людей на поверхность Луны. Нил Армстронг и Базз Олдрин работали на поверхности около двух с половиной часов.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>1969</dd></div>
+        <div><dt>Цель</dt><dd>Луна</dd></div>
+        <div><dt>Тип</dt><dd>Пилотируемая миссия</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-001.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="voyager 1" data-agency="nasa" data-target="внешняя солнечная система" data-status="активна" data-year="1977">
+      <div class="card-top"><span class="mission-id">MISSION-002</span><span class="status">Активна</span></div>
+      <h2>Voyager 1</h2>
+      <p class="description">Исследовал Юпитер и Сатурн, а затем продолжил полёт в межзвёздное пространство.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>1977</dd></div>
+        <div><dt>Цель</dt><dd>Внешняя Солнечная система</dd></div>
+        <div><dt>Тип</dt><dd>Межпланетный зонд</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-002.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="voyager 2" data-agency="nasa" data-target="юпитер, сатурн, уран, нептун" data-status="активна" data-year="1977">
+      <div class="card-top"><span class="mission-id">MISSION-003</span><span class="status">Активна</span></div>
+      <h2>Voyager 2</h2>
+      <p class="description">Единственный аппарат, посетивший Уран и Нептун с близкого расстояния.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>1977</dd></div>
+        <div><dt>Цель</dt><dd>Юпитер, Сатурн, Уран, Нептун</dd></div>
+        <div><dt>Тип</dt><dd>Межпланетный зонд</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-003.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="hubble space telescope" data-agency="nasa / esa" data-target="дальний космос" data-status="активна" data-year="1990">
+      <div class="card-top"><span class="mission-id">MISSION-004</span><span class="status">Активна</span></div>
+      <h2>Hubble Space Telescope</h2>
+      <p class="description">Орбитальная обсерватория, сделавшая множество важных наблюдений галактик, туманностей и звёзд.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA / ESA</dd></div>
+        <div><dt>Год запуска</dt><dd>1990</dd></div>
+        <div><dt>Цель</dt><dd>Дальний космос</dd></div>
+        <div><dt>Тип</dt><dd>Космический телескоп</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-004.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="cassini-huygens" data-agency="nasa / esa / asi" data-target="сатурн и титан" data-status="завершена" data-year="1997">
+      <div class="card-top"><span class="mission-id">MISSION-005</span><span class="status">Завершена</span></div>
+      <h2>Cassini-Huygens</h2>
+      <p class="description">Изучал Сатурн, его кольца и спутники. Посадочный модуль Huygens совершил посадку на Титан.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA / ESA / ASI</dd></div>
+        <div><dt>Год запуска</dt><dd>1997</dd></div>
+        <div><dt>Цель</dt><dd>Сатурн и Титан</dd></div>
+        <div><dt>Тип</dt><dd>Орбитальный аппарат и зонд</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-005.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="mars odyssey" data-agency="nasa" data-target="марс" data-status="активна" data-year="2001">
+      <div class="card-top"><span class="mission-id">MISSION-006</span><span class="status">Активна</span></div>
+      <h2>Mars Odyssey</h2>
+      <p class="description">Картографирует поверхность Марса и помогает ретранслировать данные марсоходов.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>2001</dd></div>
+        <div><dt>Цель</dt><dd>Марс</dd></div>
+        <div><dt>Тип</dt><dd>Орбитальный аппарат</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-006.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="mars express" data-agency="esa" data-target="марс" data-status="активна" data-year="2003">
+      <div class="card-top"><span class="mission-id">MISSION-007</span><span class="status">Активна</span></div>
+      <h2>Mars Express</h2>
+      <p class="description">Европейская миссия по изучению атмосферы, поверхности и подповерхностных слоёв Марса.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>ESA</dd></div>
+        <div><dt>Год запуска</dt><dd>2003</dd></div>
+        <div><dt>Цель</dt><dd>Марс</dd></div>
+        <div><dt>Тип</dt><dd>Орбитальный аппарат</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-007.html">Карточка миссии <span>↗</span></a>
+    </article>
+
+    <article class="mission-card" data-name="spirit" data-agency="nasa" data-target="марс" data-status="завершена" data-year="2003">
+      <div class="card-top"><span class="mission-id">MISSION-008</span><span class="status">Завершена</span></div>
+      <h2>Spirit</h2>
+      <p class="description">Марсоход исследовал кратер Гусева и обнаружил свидетельства древней водной активности.</p>
+      <dl class="facts">
+        <div><dt>Агентство</dt><dd>NASA</dd></div>
+        <div><dt>Год запуска</dt><dd>2003</dd></div>
+        <div><dt>Цель</dt><dd>Марс</dd></div>
+        <div><dt>Тип</dt><dd>Марсоход</dd></div>
+      </dl>
+      <a class="detail-link" href="mission-008.html">Карточка миссии <span>↗</span></a>
+    </article>
+    </div>
+    <p id="empty" class="empty" hidden>Ничего не найдено. Попробуй изменить фильтры.</p>
+    <nav class="pagination" aria-label="Страницы каталога"><a class="page-link current" href="index.html">1</a><a class="page-link " href="pages/2.html">2</a><a class="page-link " href="pages/3.html">3</a></nav>
+  </section>
+  <section class="scraper-note"><span class="note-icon">⌘</span><div><strong>Для разработчиков</strong><p>Данные доступны в HTML и JSON. У каждой записи есть устойчивые CSS-классы и атрибуты data-* — удобно тренироваться с requests и BeautifulSoup.</p></div><a href="data/missions.json">Открыть JSON →</a></section>
+</main>
+<footer><span>SPACEBASE © 2026</span><span>Учебный каталог · Данные для практики парсинга</span></footer>
+</body></html>
